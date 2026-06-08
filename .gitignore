@@ -1,0 +1,25 @@
+.vscode/
+
+# Large local tool source/build trees
+abc-src/
+abc_work/
+
+# Local downloaded binaries and scratch files
+abc00406.exe
+abc.rc
+abc_cmd.log
+abc_cmd.script
+abc_cmd2.log
+abc_cmd2.script
+abc_contents.html
+abc_help.log
+abc_help.script
+abc_help2.log
+abc_help2.script
+abc_helpc.log
+abc_index.html
+abc_starting.html
+
+# Python cache
+__pycache__/
+*.pyc

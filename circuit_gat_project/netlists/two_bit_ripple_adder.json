@@ -1,0 +1,20 @@
+{
+  "name": "two_bit_ripple_adder",
+  "description": "Gate-level 2-bit ripple-carry adder with carry-in fixed to zero.",
+  "source_reference": "https://github.com/VarshithGovi/2bit-Ripple-Carry-Adder-Verilog",
+  "primary_inputs": ["a0", "a1", "b0", "b1"],
+  "gates": [
+    { "name": "xor0", "type": "XOR", "inputs": ["a0", "b0"] },
+    { "name": "and0", "type": "AND", "inputs": ["a0", "b0"] },
+    { "name": "xor1", "type": "XOR", "inputs": ["a1", "b1"] },
+    { "name": "xor2", "type": "XOR", "inputs": ["xor1", "and0"] },
+    { "name": "and1", "type": "AND", "inputs": ["a1", "b1"] },
+    { "name": "and2", "type": "AND", "inputs": ["xor1", "and0"] },
+    { "name": "or0", "type": "OR", "inputs": ["and1", "and2"] }
+  ],
+  "primary_outputs": {
+    "s0": "xor0",
+    "s1": "xor2",
+    "cout": "or0"
+  }
+}

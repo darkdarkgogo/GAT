@@ -1,0 +1,5 @@
+read_bench c5315.bench
+strash
+write_verilog c5315_abc_aig.v
+write_bench c5315_abc_aig.bench
+quit
